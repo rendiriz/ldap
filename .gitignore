@@ -1,0 +1,6 @@
+# local env files
+.env
+.env*.local
+
+ldap_data
+ldap_config
